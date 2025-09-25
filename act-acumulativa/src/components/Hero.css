@@ -1,0 +1,12 @@
+/* src/components/Hero.css */
+.hero {
+  background-size: cover;
+  background-position: center;
+  padding: 100px 0;
+}
+
+.hero-content {
+  background-color: rgba(0, 0, 0, 0.5);
+  padding: 40px;
+  border-radius: 10px;
+}
